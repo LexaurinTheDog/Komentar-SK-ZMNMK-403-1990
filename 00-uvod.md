@@ -43,7 +43,7 @@ Oprávnená osoba (§ 3) písomne vyzvala povinnú osobu (§ 4) na vydanie veci 
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 1. 1. 1993) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon; poznámky pod čiarou majú informatívny charakter. V konsolidovanom znení § 24 obsahuje len bod 3. Orgány, na ktoré zákon odkazuje (napr. okresný národný výbor, ministerstvo pre správu národného majetku a jeho privatizáciu, Správa pre veci majetkové a devízové), sa uvádzajú v pôvodnom označení podľa textu zákona. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (verzia účinná od 1. 1. 1993) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom ich spomína samotný zákon; poznámky pod čiarou majú informatívny charakter. V konsolidovanom znení § 24 obsahuje len bod 3. Orgány, na ktoré zákon odkazuje (napr. okresný národný výbor, ministerstvo pre správu národného majetku a jeho privatizáciu, Správa pre veci majetkové a devízové), sa uvádzajú v pôvodnom označení podľa textu zákona. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu výkladu.
 
 ## Licencia a výhrada
 

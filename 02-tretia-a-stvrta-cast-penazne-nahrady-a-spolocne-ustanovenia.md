@@ -22,6 +22,14 @@ Odsek 3 sa týka náhrady podľa § 10 ods. 2, keď oprávnená osoba dostáva z
 
 Príklad: Dom odňatý v roku 1960 mal podľa § 19a ku dňu odňatia cenu 50 000 Kčs. Do 1. novembra 1990 uplynulo 30 rokov, náhrada teda predstavuje 50 000 + 90 % (30 × 3 %) = 95 000 Kčs. Ak vlastníkovi bolo vyplatených 10 000 Kčs, náhrada sa zníži na 85 000 Kčs.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/138/2020](https://obcan.justice.sk/content/public/item/4a6a89f7-7e06-4c13-aab9-5786a81324bb) — 30. 6. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-138-2020.md)
+  > „Judikát R 29/1999 (rozhodnutie najvyššieho súdu sp. zn. 3Cdo/188/96) má túto právnu vetu: „Za demoláciu stavby v zmysle § 14 zákona č. 403/1990 Zb., kedy vec prestáva existovať v zmysle práva, treba považovať takú deštrukciu pôvodnej stavby, po ktorej prestalo byť poznateľné dispozičné riešenie prvého nadzemného podlažia.“
+  >
+  > „Ak na mieste takto zdemolovanej stavby bola postavená nová stavba, i keď druhovo zhodná, v takomto prípade nejde o zhodnotenie stavby v zmysle § 10 ods. 1 a ods. 3 zákona č. 403/1990 Zb., ale o zriadenie novej stavby na pozemku na mieste pôvodnej zaniknutej stavby.“
+  *Poznámka:* Najvyšší súd tu reprodukuje právnu vetu judikátu R 29/1999; v danej veci ju neaplikoval pre odlišné skutkové okolnosti.
+
 ### § 15
 
 **Znenie predpisu:**
